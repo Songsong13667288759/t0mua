@@ -1,0 +1,26 @@
+【T0Mua v1.0.1 · Overseas Agent Skill Directory Submission Fields (R01 / honest boundary)】
+
+Skill name: t0mua-frontier-edition
+Display name: T0Mua
+Version: 1.0.1
+Owner / GitHub account: Songsong13667288759 (pending owner authorization for public repo)
+Repository layout: skills/t0mua-frontier-edition/SKILL.md
+
+Short description (<200 chars, for skillsdirectory.com):
+Local offline skill that verifies and previews two self-contained T0Mua HTML editions on 127.0.0.1. Zero network, zero credentials, no MCP. Use to open or check T0Mua pages.
+
+Long description (<=1024 chars, SKILL.md frontmatter):
+T0Mua — developer assistant, developers' little buddy, helping developers ship their works worldwide! Local offline skill that verifies and previews two self-contained product HTML editions (Frontier Global Edition and Global Overseas Edition) via the Python 3 standard library on 127.0.0.1 only. Zero external network, zero credentials, no payment intermediation, no MCP server. Use when the user asks to open T0Mua, view the global or overseas edition, verify the frozen pages, or check the honesty boundary.
+
+Compatibility (<=500 chars):
+Python 3.8+ standard library only; no network access, no MCP server, no API key, no third-party packages; local loopback 127.0.0.1 preview only; two self-contained offline HTML pages.
+
+Prerequisites / dependencies: Python 3.8+ (standard library only). No pip packages, no API key, no hosted service.
+License: MIT (owner-selected 2026-12-30; Copyright (c) 2026 T0Mua Developer).
+Install command (candidate): npx skills add Songsong13667288759/t0mua
+
+--- Honesty boundary ---
+· No connectors / MCP / standalone CLI / authorization form / credentials; only two local read-only Python 3 stdlib scripts.
+· "Helping developers ship their works worldwide" is a positioning slogan, not a completed publication claim.
+· No approved / listed / live / settled / certified / audited claims; 0 approval receipts, 0 settlement receipts.
+· 100/100 A+ is rev84 L1 local self-check only; never paired with AllWays 8.6.4 200/200 A+.
