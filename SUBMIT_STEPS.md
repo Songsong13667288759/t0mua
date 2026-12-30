@@ -1,6 +1,6 @@
 # T0Mua v1.0.1 · 海外 Agent Skill 渠道执行清单（2026-12-30 调研留证）
 
-> 2026-12-30 02:10 更新：所有者已拍板 MIT 并授权创建公开仓库 `Songsong13667288759/t0mua`；仍未提交任何目录、未安装、未外联。
+> 2026-12-30 17:45 更新（T36）：所有者已拍板 MIT 与合规四件套、授权代操；公开仓库 `Songsong13667288759/t0mua` 已推送合规四件套并发布 `v1.0.1-rev108-T35` Release（T35 现行交接总包）；仍未代提交任何第三方目录/厂商审核表单、未伪造外部回执。
 > 调研基线：2026-12-30 实测 `Songsong13667288759` 下 9 个公开仓库均为 AllWays / MCP 目录相关，无 `t0mua` 仓库；GitHub 搜索 `t0mua` 返回 0；skills.sh 搜索 `t0mua` 无本技能条目；`glama.ai/skills` 404。
 
 ## 0. 关键口径修正
@@ -37,3 +37,10 @@
 - 本海外候选件**独立于且不动**已提交包 `c708caac…`、SkillHub 适配包 `914913c0…`、Kimi 候选 `bd5330fb…` 与冻结 HTML `1b33410f…` / `23bb64a0…`。
 - WorkBuddy `T0Mua / v1.0.1 · os_00c84b5e63e08cbc` 审核中；腾讯 SkillHub `songsong13667288759-t0mua` v1.0.1 安全审核中；批准回执 0、到账回执 0、`productionReadinessGate=blocked`、`publicLaunchAllowed=false`。
 - 英文禁用未证实完成态 `approved / listed / live / settled / certified / audited`（否定或边界语境除外）。
+
+
+## 4. T36 真实执行记录（2026-12-30）
+
+- 经所有者明确授权代操，使用本机 GitHub PAT（repo scope）通过 **REST API** 更新本仓库根目录 `LICENSE` / `SECURITY.md` / `PRIVACY.md` / `CHANGELOG.md` / `README.md` / `SUBMIT_STEPS.md` / `FORM_FIELDS_EN.txt` / `SHA256SUMS.txt` / `RELEASE_FACTS_T36.json`；`skills/t0mua-frontier-edition/` 全目录逐字节不动。
+- 发布真实 GitHub Release `v1.0.1-rev108-T35`，附件为 T35 单一现行交接总包（SHA-256 `279640f2cc7b58301b2abcee89a5ea1f7f079ab85662b192937deec0c0632860`），冻结锚点、合并链根 `4701c13fd0bab7248a5b27f385be0de5ba8fd2319689d7052fa902a75fea7df4` 零漂移。
+- 仍由所有者本人执行：国内 8 厂商、WorkBuddy 开放平台审核跟进、SkillHub 目录表单、GitHub OAuth/npm 登录与包名确认、托管 MCP 部署。本仓库与 Release **不代表**任何平台批准、上架、收录、认证或到账。

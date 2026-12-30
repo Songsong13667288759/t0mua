@@ -3,7 +3,7 @@
 Skill name: t0mua-frontier-edition
 Display name: T0Mua
 Version: 1.0.1
-Owner / GitHub account: Songsong13667288759 (pending owner authorization for public repo)
+Owner / GitHub account: Songsong13667288759 (public source repository + GitHub Release `v1.0.1-rev108-T35`)
 Repository layout: skills/t0mua-frontier-edition/SKILL.md
 
 Short description (<200 chars, for skillsdirectory.com):
@@ -16,7 +16,7 @@ Compatibility (<=500 chars):
 Python 3.8+ standard library only; no network access, no MCP server, no API key, no third-party packages; local loopback 127.0.0.1 preview only; two self-contained offline HTML pages.
 
 Prerequisites / dependencies: Python 3.8+ (standard library only). No pip packages, no API key, no hosted service.
-License: MIT (owner-selected 2026-12-30; Copyright (c) 2026 T0Mua Developer).
+License: MIT (owner-selected 2026-12-30; Copyright (c) 2026 A你很陋室铭·私迎).
 Install command (candidate): npx skills add Songsong13667288759/t0mua
 
 --- Honesty boundary ---
