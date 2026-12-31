@@ -35,7 +35,6 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "24"
-          registry-url: "https://registry.npmjs.org"
 
       - name: Verify npm version
         run: npm --version
@@ -61,6 +60,7 @@ jobs:
         working-directory: npm-packages/${{ inputs.package }}
         env:
           NPM_CONFIG_PROVENANCE: "true"
+          NPM_CONFIG_USERCONFIG: /dev/null
         run: npm publish --access public
 
       - name: Verify published version
