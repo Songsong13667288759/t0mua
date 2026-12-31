@@ -1,0 +1,69 @@
+# Target path in repo Songsong13667288759/t0mua:
+#   .github/workflows/publish-npm.yml
+# Trusted Publisher binding MUST use workflow filename: publish-npm.yml
+# No NPM_TOKEN / NODE_AUTH_TOKEN / .npmrc auth token anywhere in this workflow.
+name: Publish T0Mua npm packages (OIDC Trusted Publishing)
+
+on:
+  workflow_dispatch:
+    inputs:
+      package:
+        description: "npm package to publish"
+        required: true
+        type: choice
+        options:
+          - t0mua-frontier-edition
+          - t0mua-developer-assistant
+          - t0mua-skill-editions
+      expected_version:
+        description: "Optional: version in package.json must equal this value"
+        required: false
+        type: string
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node 24 (npm >= 11.5.1 required for OIDC)
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          registry-url: "https://registry.npmjs.org"
+
+      - name: Verify npm version
+        run: npm --version
+
+      - name: Verify repository field matches trusted publisher
+        working-directory: npm-packages/${{ inputs.package }}
+        run: |
+          REPO=$(node -p "require('./package.json').repository?.url || ''")
+          echo "repository: $REPO"
+          case "$REPO" in
+            *"Songsong13667288759/t0mua.git"*) ;;
+            *) echo "::error::repository.url does not match Songsong13667288759/t0mua"; exit 1 ;;
+          esac
+
+      - name: Verify version if provided
+        if: inputs.expected_version != ''
+        working-directory: npm-packages/${{ inputs.package }}
+        run: |
+          V=$(node -p "require('./package.json').version")
+          test "$V" = "${{ inputs.expected_version }}" || { echo "::error::version mismatch: $V != ${{ inputs.expected_version }}"; exit 1; }
+
+      - name: Publish with short-lived OIDC token (no stored npm token)
+        working-directory: npm-packages/${{ inputs.package }}
+        env:
+          NPM_CONFIG_PROVENANCE: "true"
+        run: npm publish --access public
+
+      - name: Verify published version
+        run: |
+          V=$(node -p "require('./npm-packages/${{ inputs.package }}/package.json').version")
+          npm view "${{ inputs.package }}@$V" version dist.tarball
