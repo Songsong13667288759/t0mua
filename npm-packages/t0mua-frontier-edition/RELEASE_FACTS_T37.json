@@ -1,0 +1,32 @@
+{
+  "anchorRoot": "b68064ebbba8928e537f1101e580e935aaa061a91deb30eadc9d607cc157cfcb",
+  "boundary": {
+    "approvalReceipts": 0,
+    "claimsApproval": false,
+    "claimsCertification": false,
+    "claimsSettlement": false,
+    "coveredAutoUpgrade": 0,
+    "deployedGlobal": false,
+    "githubReleaseIsNotPlatformApproval": true,
+    "payoutReceipts": 0,
+    "pendingExternalClauses": 12,
+    "productionReadinessGate": "blocked",
+    "publicLaunchAllowed": false,
+    "signoffSlots": "0/11",
+    "submittedGlobal": false
+  },
+  "copyright": "Copyright (c) 2026 A你很陋室铭·私迎",
+  "license": "MIT",
+  "mergedChainRoot": "4701c13fd0bab7248a5b27f385be0de5ba8fd2319689d7052fa902a75fea7df4",
+  "owner": "Songsong13667288759",
+  "packageName": "t0mua-frontier-edition",
+  "publishedToNpm": false,
+  "releaseAsset": "T0Mua_rev108_T35_current_handoff_bundle.zip",
+  "releaseAssetSha256": "279640f2cc7b58301b2abcee89a5ea1f7f079ab85662b192937deec0c0632860",
+  "releaseUrl": "https://github.com/Songsong13667288759/t0mua/releases/tag/v1.0.1-rev108-T35",
+  "repository": "https://github.com/Songsong13667288759/t0mua",
+  "schema": "t0mua.npm.candidate.facts.v1",
+  "submittedByAssistant": false,
+  "threeDomainRoot": "ebd48dda1813a4aba2cfeede910a4d4142717d4578924897463523410d7bc339",
+  "version": "1.0.1"
+}

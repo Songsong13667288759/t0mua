@@ -1,0 +1,42 @@
+{
+  "author": "A你很陋室铭·私迎",
+  "description": "T0Mua rev108 frontier global edition (T10) - local offline HTML, MIT licensed.",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "editions",
+    "scripts",
+    "references",
+    "templates",
+    "SKILL.md",
+    "icon.svg",
+    "_icon.png",
+    "version.json",
+    "LICENSE",
+    "SECURITY.md",
+    "PRIVACY.md",
+    "CHANGELOG.md",
+    "RELEASE_FACTS_T37.json",
+    "SHA256SUMS.txt"
+  ],
+  "homepage": "https://github.com/Songsong13667288759/t0mua/releases/tag/v1.0.1-rev108-T35",
+  "keywords": [
+    "t0mua",
+    "offline",
+    "html",
+    "frontier-edition",
+    "rev108"
+  ],
+  "license": "MIT",
+  "name": "t0mua-frontier-edition",
+  "private": false,
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Songsong13667288759/t0mua.git"
+  },
+  "version": "1.0.2"
+}
