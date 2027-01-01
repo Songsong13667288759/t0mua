@@ -1,0 +1,23 @@
+{
+  "name": "dsh-t0mua-frontier-edition",
+  "version": "1.0.2",
+  "description": "T0Mua bundle for DeepSeek Harness (dsh): 4 offline read-only tools to list, verify and serve-check the two bundled T0Mua rev108 T10 pages and read the current honesty boundary. Python 3 stdlib only, zero network, zero credentials, zero telemetry.",
+  "license": "MIT",
+  "private": false,
+  "publishConfig": { "access": "public" },
+  "engines": { "node": ">=18", "python": ">=3.8" },
+  "repository": { "type": "git", "url": "git+https://github.com/Songsong13667288759/t0mua.git" },
+  "homepage": "https://github.com/Songsong13667288759/t0mua",
+  "keywords": ["dsh-plugin", "deepseek-harness", "deepseek", "dsh", "t0mua", "developer-assistant", "offline", "local-only", "verification", "python", "skill"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "catalog": {
+      "category": "tool",
+      "summary": {
+        "en": "T0Mua offline local developer-assistant bundle: verify and serve-check two frozen rev108 T10 product pages and read the current honesty boundary. 4 read-only tools, Python stdlib only, zero network.",
+        "zh": "T0Mua 本地离线开发者助理包：核验与预览自检两款 rev108 T10 冻结产品页、读取现行诚实边界；4 个只读工具，仅 Python 标准库，零网络、零凭据。"
+      },
+      "capabilities": ["tools", "process", "fs"]
+    }
+  }
+}
